@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All HTML5 Form Inputs Demo</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; }
+    fieldset { margin-bottom: 20px; }
+    .form-row { margin-bottom: 10px; }
+    label { display: inline-block; width: 170px; }
+  </style>
+</head>
+<body>
+
+<form action="#" method="post">
+
+  <!-- Hidden input -->
+  <input type="hidden" name="formId" value="demo-all-inputs">
+
+  <fieldset>
+    <legend>Basic Information</legend>
+
+    <div class="form-row">
+      <label for="textInput">Text:</label>
+      <input type="text" id="textInput" name="textInput" placeholder="Your name">
+    </div>
+
+    <div class="form-row">
+      <label for="emailInput">Email:</label>
+      <input type="email" id="emailInput" name="emailInput" placeholder="you@example.com">
+    </div>
+
+    <div class="form-row">
+      <label for="passwordInput">Password:</label>
+      <input type="password" id="passwordInput" name="passwordInput">
+    </div>
+
+    <div class="form-row">
+      <label for="numberInput">Number:</label>
+      <input type="number" id="numberInput" name="numberInput" min="0" max="100" step="1">
+    </div>
+
+    <div class="form-row">
+      <label for="telInput">Telephone:</label>
+      <input type="tel" id="telInput" name="telInput" placeholder="+91-9876543210">
+    </div>
+
+    <div class="form-row">
+      <label for="urlInput">Website URL:</label>
+      <input type="url" id="urlInput" name="urlInput" placeholder="https://example.com">
+    </div>
+
+    <div class="form-row">
+      <label for="searchInput">Search:</label>
+      <input type="search" id="searchInput" name="searchInput" list="searchOptions" placeholder="Search term">
+      <!-- datalist -->
+      <datalist id="searchOptions">
+        <option value="HTML"></option>
+        <option value="CSS"></option>
+        <option value="JavaScript"></option>
+      </datalist>
+    </div>
+
+  </fieldset>
+
+  <fieldset>
+    <legend>Date & Time</legend>
+
+    <div class="form-row">
+      <label for="dateInput">Date:</label>
+      <input type="date" id="dateInput" name="dateInput">
+    </div>
+
+    <div class="form-row">
+      <label for="timeInput">Time:</label>
+      <input type="time" id="timeInput" name="timeInput">
+    </div>
+
+    <div class="form-row">
+      <label for="dateTimeLocalInput">Datetime-local:</label>
+      <input type="datetime-local" id="dateTimeLocalInput" name="dateTimeLocalInput">
+    </div>
+
+    <div class="form-row">
+      <label for="monthInput">Month:</label>
+      <input type="month" id="monthInput" name="monthInput">
+    </div>
+
+    <div class="form-row">
+      <label for="weekInput">Week:</label>
+      <input type="week" id="weekInput" name="weekInput">
+    </div>
+
+  </fieldset>
+
+  <fieldset>
+    <legend>Choices & Controls</legend>
+
+    <div class="form-row">
+      <label>Checkboxes:</label>
+      <input type="checkbox" id="cb1" name="skills" value="html">
+      <label for="cb1">HTML</label>
+
+      <input type="checkbox" id="cb2" name="skills" value="css">
+      <label for="cb2">CSS</label>
+
+      <input type="checkbox" id="cb3" name="skills" value="js">
+      <label for="cb3">JavaScript</label>
+    </div>
+
+    <div class="form-row">
+      <label>Radio buttons:</label>
+      <input type="radio" id="genderMale" name="gender" value="male">
+      <label for="genderMale">Male</label>
+
+      <input type="radio" id="genderFemale" name="gender" value="female">
+      <label for="genderFemale">Female</label>
+
+      <input type="radio" id="genderOther" name="gender" value="other">
+      <label for="genderOther">Other</label>
+    </div>
+
+    <div class="form-row">
+      <label for="rangeInput">Range (0–100):</label>
+      <input type="range" id="rangeInput" name="rangeInput" min="0" max="100" value="50"
+             oninput="rangeOutput.value = rangeInput.value">
+      <!-- output -->
+      <output name="rangeOutput" id="rangeOutput">50</output>
+    </div>
+
+    <div class="form-row">
+      <label for="colorInput">Favorite color:</label>
+      <input type="color" id="colorInput" name="colorInput" value="#ff0000">
+    </div>
+
+    <div class="form-row">
+      <label for="fileInput">Upload file:</label>
+      <input type="file" id="fileInput" name="fileInput">
+    </div>
+
+    <div class="form-row">
+      <label for="selectInput">Select (with optgroup):</label>
+      <!-- select, option, optgroup -->
+      <select id="selectInput" name="selectInput">
+        <optgroup label="Frontend">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+        </optgroup>
+        <optgroup label="Backend">
+          <option value="node">Node.js</option>
+          <option value="python">Python</option>
+        </optgroup>
+      </select>
+    </div>
+
+  </fieldset>
+
+  <fieldset>
+    <legend>Text Area & Status</legend>
+
+    <div class="form-row">
+      <label for="message">Textarea:</label>
+      <textarea id="message" name="message" rows="4" cols="40"
+                placeholder="Enter your comments here"></textarea>
+    </div>
+
+    <div class="form-row">
+      <label>Progress (demo):</label>
+      <!-- progress -->
+      <progress id="progressDemo" value="70" max="100">70%</progress>
+    </div>
+
+    <div class="form-row">
+      <label>Meter (demo):</label>
+      <!-- meter -->
+      <meter id="meterDemo" min="0" max="100" low="30" high="80" optimum="70" value="60">
+        60 out of 100
+      </meter>
+    </div>
+
+  </fieldset>
+
+  <fieldset>
+    <legend>Form Actions</legend>
+
+    <div class="form-row">
+      <!-- button, submit, reset -->
+      <input type="submit" value="Submit Form">
+      <input type="reset" value="Reset Form">
+      <input type="button" value="Plain Button" onclick="alert('Button clicked!')">
+    </div>
+  </fieldset>
+
+</form>
+
+<script>
+  // Initialize output for range on load
+  const rangeInput = document.getElementById('rangeInput');
+  const rangeOutput = document.getElementById('rangeOutput');
+  rangeOutput.value = rangeInput.value;
+</script>
+
+</body>
+</html>
